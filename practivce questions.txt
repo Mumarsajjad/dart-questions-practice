@@ -1,0 +1,142 @@
+🧠 Dart Practice Questions
+1️⃣ Even / Odd Check
+
+User se number lo aur batao:
+
+Even hai
+
+Ya Odd hai
+
+Example output:
+
+Enter number: 7
+Output: Odd Number
+2️⃣ Largest Number
+
+3 variables banao:
+
+num1 = 10
+num2 = 25
+num3 = 15
+
+Program bataye sabse bada number konsa hai.
+
+3️⃣ Temperature Checker
+
+Ek variable:
+
+temperature = 30
+
+Condition lagao:
+
+<0  Freezing
+0-10 Very Cold
+10-20 Cold
+20-30 Normal
+30+ Hot
+4️⃣ Simple Calculator
+
+User se 2 numbers aur operation lo:
+
++
+-
+*
+/
+
+Program result print kare.
+
+Example:
+
+Enter first number: 5
+Enter second number: 3
+Enter operator: +
+
+Output: 8
+📋 List Practice
+5️⃣ List Sum
+
+Ek list banao:
+
+[10,20,30,40,50]
+
+Program total sum calculate kare.
+
+Expected output:
+
+Total = 150
+6️⃣ Find Largest in List
+
+List:
+
+[12,45,7,89,23]
+
+Program largest number find kare.
+
+Output:
+
+Largest = 89
+🗺️ Map Practice
+7️⃣ Student Marks
+
+Map:
+
+{
+Ali:80
+Ahmed:40
+Sara:65
+}
+
+Program check kare:
+
+>=50 Pass
+<50 Fail
+8️⃣ Shopping Cart
+
+Map:
+
+{
+Apple:200
+Banana:100
+Orange:150
+}
+
+Program total price calculate kare.
+
+Output:
+
+Total price = 450
+🔥 Challenge Questions
+9️⃣ Count Even Numbers in List
+
+List:
+
+[2,5,8,11,14,17]
+
+Program bataye kitne even numbers hain.
+
+Output:
+
+Even numbers = 3
+🔟 Mini Quiz System
+
+Map:
+
+{
+Capital of Pakistan : Islamabad
+2+2 : 4
+Color of sky : Blue
+}
+
+Program:
+
+Question print kare
+
+User answer le
+
+Check kare correct hai ya nahi
+
+Score count kare
+
+Final output:
+
+Your Score = 2/3
